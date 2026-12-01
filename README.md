@@ -1,16 +1,22 @@
-## Hi there 👋
+# Xingeng Feng
 
-<!--
-**xingengfengAlex/xingengfengAlex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## GitHub 公开统计
 
-Here are some ideas to get you started:
+![GitHub 公开统计](./github-stats.svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 服务商经营工作台
+
+区域运营商演示视角共有 **10 个一级入口**。下方是 **2026 年 8 月**虚拟演示数据的汇总。
+
+| 入口 | 展示内容 |
+| --- | --- |
+| 经营总览 | 终端销售额 143.00 万元，目标 152.00 万元，达成 94.1%，距目标 9.00 万元 |
+| 客资与转化 | 毛客资 1,079 条，有效 848 条，已分配 710 条，到店或上门 260 条，成交 66 单 |
+| 数据看板 | 辖区 4 家演示门店，支持按目标差额查看单店及业务方向 |
+| 财务 | 运营中心收入 55.60 万元，成本 47.80 万元，净利 7.80 万元 |
+| 计划与任务 | 年度计划、经营日历及关键任务 |
+| 经营复盘 | 月度及阶段经营复盘 |
+| 业绩与薪酬 | 组织、绩效方案及薪酬管理 |
+| 总部数据接入 | 数据来源、更新频率及可见范围 |
+| 协同与反馈 | 总部协同、问题及反馈 |
+| AI 分析看板 | 经营指标与业务问题分析 |
