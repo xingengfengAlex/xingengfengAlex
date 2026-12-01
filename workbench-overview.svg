@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="304" viewBox="0 0 728 304" role="img" aria-labelledby="title desc">
+<title id="title">服务商经营工作台</title>
+<desc id="desc">2026 年 8 月虚拟演示汇总。10 个一级入口、4 家门店，销售 143 万元、达成率 94.1%，获客 1,079 条、成交 66 单。</desc>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#f1f8ff"/><stop offset="1" stop-color="#cfe2ff"/></linearGradient></defs>
+<rect x="1" y="1" width="726" height="302" rx="22" fill="url(#background)" stroke="#bed3eb"/>
+<g opacity=".48" fill="#fff"><circle cx="633" cy="54" r="37"/><circle cx="678" cy="44" r="19"/></g>
+<g fill="#18375f" font-family="Inter,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,system-ui,sans-serif">
+<text x="26" y="40" font-size="24" font-weight="700">服务商经营工作台</text>
+<text x="27" y="65" font-size="13" fill="#435a75">2026 年 8 月 · 虚拟演示数据</text>
+<g transform="translate(24 88)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">一级入口</text><text x="15" y="52" font-size="24" font-weight="700">10</text><text x="15" y="73" font-size="12" fill="#435a75">区域运营商视角</text></g>
+<g transform="translate(256 88)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">演示门店</text><text x="15" y="52" font-size="24" font-weight="700">4</text><text x="15" y="73" font-size="12" fill="#435a75">辖区汇总</text></g>
+<g transform="translate(488 88)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">终端销售额</text><text x="15" y="52" font-size="24" font-weight="700">143.00 万</text><text x="15" y="73" font-size="12" fill="#435a75">目标 152.00 万</text></g>
+<g transform="translate(24 191)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">达成率</text><text x="15" y="52" font-size="24" font-weight="700">94.1%</text><text x="15" y="73" font-size="12" fill="#435a75">距目标 9.00 万</text></g>
+<g transform="translate(256 191)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">毛客资</text><text x="15" y="52" font-size="24" font-weight="700">1,079 条</text><text x="15" y="73" font-size="12" fill="#435a75">有效 848 条</text></g>
+<g transform="translate(488 191)"><rect width="216" height="88" rx="14" fill="#fff" fill-opacity=".69" stroke="#fff"/><text x="15" y="24" font-size="13" fill="#435a75">成交</text><text x="15" y="52" font-size="24" font-weight="700">66 单</text><text x="15" y="73" font-size="12" fill="#435a75">到店或上门 260 条</text></g>
+</g></svg>
