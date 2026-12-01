@@ -1,6 +1,9 @@
 name: Refresh README Stats
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/readme-stats.yml
   schedule:
     - cron: '31 1 * * 1'
 permissions:
