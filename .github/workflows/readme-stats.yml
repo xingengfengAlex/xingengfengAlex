@@ -1,0 +1,28 @@
+name: Refresh README Stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '31 1 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: profile-readme-stats
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=xingengfengAlex&bg_color=135,eff7ff,d8e9ff&title_color=163556&text_color=284761&icon_color=1a55a1&border_color=bcd4f0&border_radius=16&show_icons=true&hide_rank=true
+          path: github-stats.svg
+          token: ${{ github.token }}
+          fail_on_error: 'true'
+      - name: Save refreshed card
+        run: |
+          git add github-stats.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh GitHub README Stats"
+            git push
+          fi
